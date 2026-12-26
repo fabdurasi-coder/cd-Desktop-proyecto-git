@@ -1,0 +1,21 @@
+/* Estilos exclusivos de Nosotros y Reseñas */
+.pagina-informativa .pagina-header{height:68px;background:transparent;border:0}
+html.web-publica .pagina-header .menu-trigger{
+  display:inline-flex;position:fixed;top:14px;left:5%;right:auto;
+  background:#171717;color:#fff;border:1px solid #171717
+}
+html.web-publica .pagina-header .menu-panel:not([open]){display:none}
+html.web-publica .pagina-header .menu-panel[open]{display:flex}
+.nosotros-contenido .bloque-informativo{
+  display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+  align-items:center;gap:clamp(18px,4vw,48px)
+}
+.bloque-informativo img{display:block;width:100%;max-height:360px;object-fit:contain;border-radius:10px}
+.nosotros-contenido .valores-lista{display:grid;gap:8px}
+.nosotros-contenido .mision-vision{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px
+}
+.mision-vision p,.bloque-informativo p{line-height:1.65}
+@media(max-width:650px){
+  .nosotros-contenido .bloque-informativo,.nosotros-contenido .mision-vision{grid-template-columns:1fr}
+}
