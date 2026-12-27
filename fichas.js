@@ -43,7 +43,7 @@
     bolsonegrohebilla: 'Estructura firme, líneas limpias y diseño definido. Hebilla frontal que le da carácter, sin perder lo clásico. Asa corta + correa larga. Se lleva en la mano o cruzado. Cuero vacuno nacional | Hecho a mano en Cali.',
     bolsobasketbeigechampana: 'Combinación de dos tonos, líneas suaves y forma compacta. Cuero con textura que le da cuerpo y se siente al tacto. Correa larga para llevarlo al hombro o cruzado. Cuero vacuno nacional | Hecho a mano en Cali.',
     bolsototegris: 'Forma alta y alargada, líneas limpias y estructura firme. Asas largas para llevarlo al hombro, cómodo y con presencia. Cuero con textura, suave al tacto y con cuerpo. Cuero vacuno nacional | Hecho a mano en Cali.',
-    bolsofloralverdeesmeralda: 'Estampado floral con centro en cuero azul, pieza única y con carácter. Forma compacta, asa corta para llevar en la mano o en el brazo. Cuero con textura, suave al tacto y con cuerpo. Cuero vacuno nacional | Hecho a mano en Cali.',
+    bolsofloralverdeesmeralda: 'Estampado floral con centro en cuero azul, pieza única y con carácter. Foidrma compacta, asa corta para llevar en la mano o en el brazo. Cuero con textura, suave al tacto y con cuerpo. Cuero vacuno nacional | Hecho a mano en Cali.',
     bolsobasketrayascafe: 'Combinación de cuero liso y rayas, pieza con carácter y textura. Forma tipo balde, amplia y cómoda, con asa para llevar al hombro. Cuero vacuno nacional | Hecho a mano en Cali.'
   };
   let missingProduct = false;
@@ -77,7 +77,7 @@
         button.append(img); button.onclick = () => { main.src = fotoLigera(src); }; thumbs.append(button);
       }); gallery.append(thumbs);
     }
-    if (!photos.length && p.id) getImage(p.id).then(src => { if (src) { main.src = src; gallery.prepend(main); } });
+    if (!photos.length && p.supabaseld) getImage(p.supabaseld).then(src => { if (src) { main.src = src; gallery.prepend(main); } });
     const info = make('div'); info.className = 'ficha-info';
     info.append(make('h1', p.name));
     const price = p.price != null && Number(p.price) > 0 ? '$' + formatoCop.format(Number(p.price)) : '';
